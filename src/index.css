@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root{
+  --bg-color: #0f3951;
+  --text-color: #ffffff;
+  --green-color: #56802a;
+  --red-color: #d00000;
+  --blue-color: #3e92cc;
+  --yellow-color: #ffb703;
+  --orange-color: #f39237;
+  --black-color: #000000;
+  --zinc-color: #1e1b18;
+  --gray-color: #6b7280;
+}
+
+.btn {
+  padding: 0.60rem 1rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 600; 
+  color: var(--text-color);
+  text-decoration: none;
+  text-align: center;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.btn:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+#btn {
+  border: 2px solid var(--text-color);
+}
+
+#btn:hover {
+  border: 2px solid var(--yellow-color);
+  color: var(--yellow-color);
+}
+
+#btn-green {
+  background-color: var(--green-color);
+  color: var(--text-color); 
+}
+
+#btn-green:hover {
+  background-color: #6a9c34; 
+}
+
+#btn-orange {
+  background-color: var(--orange-color);
+  color: var(--text-color); 
+}
+
+#btn-orange:hover {
+  background-color: #fb8500; 
+}
+
+#btn-red {
+  background-color: var(--red-color);
+  color: var(--text-color); 
+}
+
+#btn-red:hover {
+  background-color: #e00000; 
+}
+
+#btn-blue {
+  background-color: var(--blue-color);
+  color: var(--text-color);
+}
+
+#btn-blue:hover {
+  background-color: #4aa3de; 
+}
+
+#btn-yellow {
+  background-color: var(--yellow-color);
+  color: var(--black-color); 
+}
+
+#btn-yellow:hover {
+  background-color: #ffc32b; 
+}
+
+#btn-zinc {
+  background-color: var(--zinc-color);
+  color: var(--text-color); 
+}
+
+#btn-zinc:hover {
+  background-color: #332d29; 
+}
+
+#btn-gray {
+  background-color: var(--gray-color);
+  color: var(--text-color); 
+}
+
+#btn-gray:hover {
+  background-color: #7e8590; 
+}
+
+#btn-bg {
+  background-color: var(--bg-color);
+  color: var(--text-color); 
+}
+
+#btn-bg:hover {
+  background-color: #1b5270; 
+}
